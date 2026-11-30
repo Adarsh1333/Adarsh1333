@@ -28,7 +28,7 @@ I'm a Computer Science and Engineering student interested in building scalable s
 
 ---
 
-## ⚡ My Technology Universe
+##  My Technology Universe
 
 <div align="center">
 
