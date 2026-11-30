@@ -108,11 +108,18 @@ Building a GPT-style language model from fundamental neural network concepts.
 
 ## 📈 Contribution Activity
 
-<div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Adarsh1333&theme=tokyo-night&hide_border=true&area=true" width="100%"/>
+<h2 align="center">🐍 Contribution Snake</h2>
 
-</div>
+<picture>
+  <source media="(prefers-color-scheme: dark)"
+    srcset="https://raw.githubusercontent.com/Adarsh1333/Adarsh1333/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)"
+    srcset="https://raw.githubusercontent.com/Adarsh1333/Adarsh1333/output/github-contribution-grid-snake.svg" />
+  <img alt="GitHub Contribution Snake"
+    src="https://raw.githubusercontent.com/Adarsh1333/Adarsh1333/output/github-contribution-grid-snake.svg" />
+</picture>
+
 
 ---
 
@@ -151,3 +158,4 @@ Building a GPT-style language model from fundamental neural network concepts.
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1A1B27,50:7AA2F7,100:BB9AF7&height=130&section=footer"/>
 
 </div>
+
