@@ -52,7 +52,7 @@ I'm a Computer Science and Engineering student interested in building scalable s
 
 ---
 
-## 🧠 Featured Projects
+##  Featured Projects
 
 ### 01 — GPT From Scratch
 **Artificial Intelligence | Deep Learning | NumPy**
