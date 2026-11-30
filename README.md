@@ -78,23 +78,7 @@ Building a GPT-style language model from fundamental neural network concepts.
 - Real-time eye monitoring.
 - Computer vision-based alert system.
 
----
 
-## 📊 GitHub Dashboard
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Adarsh1333&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true"/>
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Adarsh1333&layout=compact&theme=tokyonight&hide_border=true"/>
-
-<br/>
-
-<img width="80%" src="https://streak-stats.demolab.com?user=Adarsh1333&theme=tokyonight&hide_border=true"/>
-
-</div>
-
----
 
 ## 🐍 Contribution Snake
 
