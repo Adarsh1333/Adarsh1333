@@ -1,4 +1,4 @@
-# 👋 Hey, I'm Adarsh Chandrol
+#  Hey, I'm Adarsh Chandrol
 
 <div align="center">
 
